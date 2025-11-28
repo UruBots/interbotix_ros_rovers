@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>locobot_mapping</name>
+  <version>1.0.0</version>
+  <description>Cartographer SLAM package for LoCoBot WX250s with RPLIDAR A3 and RealSense D435</description>
+  <maintainer email="user@todo.todo">Your Name</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Cartographer dependencies -->
+  <exec_depend>cartographer_ros</exec_depend>
+  
+  <!-- ROS 2 message dependencies -->
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  
+  <!-- TF2 dependencies -->
+  <exec_depend>tf2</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>tf2_geometry_msgs</exec_depend>
+  
+  <!-- ROS 2 core dependencies -->
+  <exec_depend>rclcpp</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  
+  <!-- RViz -->
+  <exec_depend>rviz2</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
